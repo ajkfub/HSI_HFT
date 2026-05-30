@@ -1,0 +1,110 @@
+effective_date,n_constituents,action,count_delta,stock_code,listing_place,name_en
+2008-10-08,42,delete,-1,906,Hong Kong 香港,China Netcom
+2009-06-08,42,add,+1,836,Hong Kong 香港,China Res Power
+2009-06-08,42,delete,-1,551,Hong Kong 香港,Yue Yuen Ind
+2010-03-08,43,add,+1,1109,Hong Kong 香港,China Res Land
+2010-09-06,45,add,+2,1880,Hong Kong 香港,Belle Int'l
+2010-09-06,45,add,+2,1898,Hong Kong 香港,China Coal
+2011-06-07,46,add,+2,1044,Hong Kong 香港,Hengan Int'l
+2011-06-07,46,add,+2,1299,Hong Kong 香港,AIA
+2011-06-07,46,delete,-1,2038,Hong Kong 香港,FIH
+2011-12-05,48,add,+2,151,Hong Kong 香港,Want Want China
+2011-12-05,48,add,+2,322,Hong Kong 香港,Tingyi
+2012-06-04,49,add,+1,1928,Hong Kong 香港,Sands China Ltd
+2012-12-10,50,add,+1,135,Hong Kong 香港,Kunlun Energy
+2013-03-04,50,add,+1,992,Hong Kong 香港,Lenovo Group
+2013-03-04,50,delete,-1,2600,Hong Kong 香港,CHALCO
+2013-06-17,50,add,+1,27,Hong Kong 香港,Galaxy Ent
+2013-06-17,50,delete,-1,330,Hong Kong 香港,Esprit Hldgs
+2014-03-10,50,add,+1,2319,Hong Kong 香港,Mengniu Dairy
+2014-03-10,50,delete,-1,1898,Hong Kong 香港,China Coal
+2014-12-08,50,add,+1,823,Hong Kong 香港,Link REIT
+2014-12-08,50,delete,-1,1199,Hong Kong 香港,COSCO Pacific
+2015-03-18,50,add,+1,1,Hong Kong 香港,CKH Holdings
+2015-03-18,50,delete,-1,1,Hong Kong 香港,Cheung Kong
+2015-05-27,49,delete,-1,13,Hong Kong 香港,Hutchison
+2015-06-03,50,add,+1,1113,Hong Kong 香港,Ck Property
+2016-03-14,50,add,+1,1038,Hong Kong 香港,CKI Holdings
+2016-03-14,50,delete,-1,291,Hong Kong 香港,China Res Beer
+2016-09-05,50,add,+1,2018,Hong Kong 香港,AAC Tech
+2016-09-05,50,delete,-1,322,Hong Kong 香港,Tingyi
+2017-03-06,50,add,+1,175,Hong Kong 香港,Geely Auto
+2017-03-06,50,delete,-1,494,Hong Kong 香港,Li & Fung
+2017-07-19,49,delete,-1,1880,Hong Kong 香港,Belle Int'l
+2017-09-04,50,add,+1,288,Hong Kong 香港,WH Group
+2017-11-23,51,add,+1,1997,Hong Kong 香港,Wharf REIC
+2017-12-04,51,add,+2,2007,Hong Kong 香港,Country Garden
+2017-12-04,51,add,+2,2382,Hong Kong 香港,Sunny Optical
+2017-12-04,51,delete,-2,135,Hong Kong 香港,Kunlun Energy
+2017-12-04,51,delete,-2,293,Hong Kong 香港,Cathay Pac Air
+2018-03-05,50,delete,-1,4,Hong Kong 香港,Wharf Holdings
+2018-06-04,50,add,+1,1093,Hong Kong 香港,CSPC PHARMA
+2018-06-04,50,delete,-1,992,Hong Kong 香港,Lenovo Group
+2018-09-10,50,add,+2,1177,Hong Kong 香港,SINO BIOPHARM
+2018-09-10,50,add,+2,2313,Hong Kong 香港,SHENZHOU INTL
+2018-09-10,50,delete,-2,23,Hong Kong 香港,BANK OF E ASIA
+2018-09-10,50,delete,-2,144,Hong Kong 香港,CHINA MER PORT
+2019-03-11,50,add,+1,669,Hong Kong 香港,TECHTRONIC IND
+2019-03-11,50,delete,-1,836,Hong Kong 香港,CHINA RES POWER
+2020-09-07,50,add,+3,1810,Hong Kong 香港,XIAOMI-W
+2020-09-07,50,add,+3,2269,Hong Kong 香港,WUXI BIO
+2020-09-07,50,add,+3,9988,Hong Kong 香港,BABA-SW
+2020-09-07,50,delete,-3,83,Hong Kong 香港,SINO LAND
+2020-09-07,50,delete,-3,151,Hong Kong 香港,WANT WANT CHINA
+2020-09-07,50,delete,-3,1088,Hong Kong 香港,CHINA SHENHUA
+2020-12-07,52,add,+3,1876,Hong Kong 香港,BUD APAC
+2020-12-07,52,add,+3,2020,Hong Kong 香港,ANTA SPORTS
+2020-12-07,52,add,+3,3690,Hong Kong 香港,MEITUAN-W
+2020-12-07,52,delete,-1,19,Hong Kong 香港,SWIRE PACIFIC A
+2021-03-15,55,add,+3,241,Hong Kong 香港,ALI HEALTH
+2021-03-15,55,add,+3,960,Hong Kong 香港,LONGFOR GROUP
+2021-03-15,55,add,+3,6862,Hong Kong 香港,HAIDILAO
+2021-06-07,58,add,+3,968,Hong Kong 香港,XINYI SOLAR
+2021-06-07,58,add,+3,1211,Hong Kong 香港,BYD COMPANY
+2021-06-07,58,add,+3,6098,Hong Kong 香港,CG SERVICES
+2021-09-06,60,add,+3,868,Hong Kong 香港,XINYI GLASS
+2021-09-06,60,add,+3,2331,Hong Kong 香港,LI NING
+2021-09-06,60,add,+3,3968,Hong Kong 香港,CM BANK
+2021-09-06,60,delete,-1,3328,Hong Kong 香港,BANKCOMM
+2021-12-06,64,add,+4,291,Hong Kong 香港,CHINA RES BEER
+2021-12-06,64,add,+4,2688,Hong Kong 香港,ENN ENERGY
+2021-12-06,64,add,+4,9618,Hong Kong 香港,JD-SW
+2021-12-06,64,add,+4,9999,Hong Kong 香港,NTES-S
+2022-03-07,66,add,+2,992,Hong Kong 香港,LENOVO GROUP
+2022-03-07,66,add,+2,9633,Hong Kong 香港,NONGFU SPRING
+2022-06-13,69,add,+4,316,Hong Kong 香港,OOIL
+2022-06-13,69,add,+4,881,Hong Kong 香港,ZHONGSHENG HLDG
+2022-06-13,69,add,+4,981,Hong Kong 香港,SMIC
+2022-06-13,69,add,+4,1378,Hong Kong 香港,CHINAHONGQIAO
+2022-06-13,69,delete,-1,2018,Hong Kong 香港,AAC TECH
+2022-09-05,73,add,+4,1088,Hong Kong 香港,CHINA SHENHUA
+2022-09-05,73,add,+4,1929,Hong Kong 香港,CHOW TAI FOOK
+2022-09-05,73,add,+4,3692,Hong Kong 香港,HANSOH PHARMA
+2022-09-05,73,add,+4,9888,Hong Kong 香港,BIDU - SW
+2022-12-05,76,add,+3,322,Hong Kong 香港,TINGYI
+2022-12-05,76,add,+3,1209,Hong Kong 香港,CHINA RES MIXC
+2022-12-05,76,add,+3,6690,Hong Kong 香港,HAIER SMARTHOME
+2023-06-05,80,add,+4,836,Hong Kong 香港,CHINA RES POWER
+2023-06-05,80,add,+4,2899,Hong Kong 香港,ZIJIN MINING
+2023-06-05,80,add,+4,6618,Hong Kong 香港,JD HEALTH
+2023-06-05,80,add,+4,9961,Hong Kong 香港,TRIP.COM - S
+2023-09-05,80,add,+1,1099,Hong Kong 香港,SINOPHARM
+2023-09-05,80,delete,-1,2007,Hong Kong 香港,COUNTRY GARDEN
+2023-12-04,82,add,+2,2015,Hong Kong 香港,LI AUTO - W
+2023-12-04,82,add,+2,2359,Hong Kong 香港,WUXI APPTEC
+2024-06-11,82,add,+1,285,Hong Kong 香港,BYD ELECTRONIC
+2024-06-11,82,delete,-1,6098,Hong Kong 香港,CG SERVICES
+2024-12-09,83,add,+2,1024,Hong Kong 香港,KUAISHOU - W
+2024-12-09,83,add,+2,9901,Hong Kong 香港,NEW ORIENTAL - S
+2024-12-09,83,delete,-1,17,Hong Kong 香港,NEW WORLD DEV
+2025-06-09,85,add,+2,300,Hong Kong 香港,MIDEA GROUP
+2025-06-09,85,add,+2,2057,Hong Kong 香港,ZTO EXPRESS - W
+2025-09-08,88,add,+3,728,Hong Kong 香港,CHINA TELECOM
+2025-09-08,88,add,+3,2618,Hong Kong 香港,JD LOGISTICS
+2025-09-08,88,add,+3,9992,Hong Kong 香港,POP MART
+2025-12-08,89,add,+1,1801,Hong Kong 香港,INNOVENT BIO
+2026-01-15,88,delete,-1,11,Hong Kong 香港,HANG SENG BANK
+2026-03-09,90,add,+3,3750,Hong Kong 香港,CATL
+2026-03-09,90,add,+3,3993,Hong Kong 香港,CMOC
+2026-03-09,90,add,+3,6181,Hong Kong 香港,LAOPU GOLD
+2026-03-09,90,delete,-1,881,Hong Kong 香港,ZHONGSHENG HLDG
